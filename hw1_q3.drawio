@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36" version="26.2.4">
+  <diagram name="Page-1" id="Mt0GiqPeOLN-FTA38YrQ">
+    <mxGraphModel dx="1428" dy="759" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-1" value="&lt;b&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;دوره&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wBzpYF4yNG2NXr-k9H3s-2" target="wBzpYF4yNG2NXr-k9H3s-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-2" value="&lt;u&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;شماره&lt;/font&gt;&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="70" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-3" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;تعداد واحد&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="70" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-4" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;عنوان&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="70" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wBzpYF4yNG2NXr-k9H3s-5" target="wBzpYF4yNG2NXr-k9H3s-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-5" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;سرفصل&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="70" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-6" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b style=&quot;&quot;&gt;دانشجویان&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="wBzpYF4yNG2NXr-k9H3s-7" target="wBzpYF4yNG2NXr-k9H3s-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-7" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;u&gt;شناسه&lt;/u&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="210" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-12" value="&lt;b&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;اساتید&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="365" y="560" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-13" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;u&gt;شناسه&lt;/u&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="640" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-14" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;دانشکده&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="640" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.675;entryY=0.017;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="wBzpYF4yNG2NXr-k9H3s-4" target="wBzpYF4yNG2NXr-k9H3s-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.325;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="wBzpYF4yNG2NXr-k9H3s-3" target="wBzpYF4yNG2NXr-k9H3s-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-29" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;دوره های ارایه شده در نیمسال&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="370" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-31" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;سال نیمسال&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="310" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-32" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;شماره بخش&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="370" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wBzpYF4yNG2NXr-k9H3s-33" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;اساتید مربوطه&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="430" width="100" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
